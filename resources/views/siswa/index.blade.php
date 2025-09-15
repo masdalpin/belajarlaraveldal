@@ -4,7 +4,7 @@
     <div class="container">
         <h3>Data Siswa</h3>
         <a href="{{ route('siswa.create') }}" class="btn btn-primary my-3">
-            Tambah Siswa
+            Tambah Siswa Badung
         </a>
         <table class="table table-striped">
             <thead>
